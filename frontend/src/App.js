@@ -174,7 +174,7 @@ export default function App() {
   }, [bags]);
 
   return (
-    <div className="container">
+    <div className="app-container">
       <div className="header">
         <div className="brand">
           <h1>AA Ops — Baggage Tracker</h1>
@@ -187,7 +187,7 @@ export default function App() {
         </div>
       </div>
 
-      <div className="row" style={{ marginBottom: 14 }}>
+      <div className="row statsRow" style={{ marginBottom: 14 }}>
         <div className="card statCard">
           <div className="statLabel">Total Bags</div>
           <div className="statValue">{stats.total}</div>
@@ -222,7 +222,7 @@ export default function App() {
 
         <div className="row" style={{ marginBottom: 10 }}>
           <input
-            className="input"
+            className="input searchInput"
             placeholder="Search tag (ex: AA123456)"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
@@ -231,7 +231,7 @@ export default function App() {
         </div>
 
         <form
-          className="row"
+          className="row formRow"
           onSubmit={editingId ? saveEdit : addBag}
           style={{ marginBottom: 12 }}
         >
