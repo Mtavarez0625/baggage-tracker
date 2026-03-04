@@ -228,3 +228,93 @@ td.actionsCol {
   background: rgba(239, 68, 68, 0.10);
   border-color: rgba(239, 68, 68, 0.55);
 }
+
+/* ---------- Mobile Responsive Layout ---------- */
+
+@media (max-width: 768px) {
+  .container {
+    margin: 16px auto;
+    padding: 0 12px;
+  }
+
+  .header {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+
+  /* Stats: 2 columns on mobile */
+
+  .statsRow {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .statCard {
+    min-width: 0;
+  }
+
+  /* Form: 1 column on mobile */
+  .formRow {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .input, .select, .button {
+    width: 100%;
+    min-width: 0;
+    font-size: 16px;
+  }
+
+  .tableWrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+  }
+
+  th, td {
+    padding: 8px;
+    font-size: 14px;
+  }
+}
+
+/* Very small phone: stats become 1 column too */
+
+@media (max-width: 420px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .formRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  /* Make the search bar full width */
+  .formRow .searchInput {
+    grid-column: 1 / -1;
+  }
+
+  /* Make Add Bag button full width */
+  .formRow .button {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    margin-bottom: 14px;
+  }
+}
+
+
